@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Shopping Cart</h1>
+        <div class="cart">
+            <span>Cart: </span><span id="cart-count">0</span> items
+        </div>
+    </header>
+
+    <main>
+        <div class="products">
+            <div class="product">
+                <h3>Product 1</h3>
+                <p>Price: Rupee 10</p>
+                <button onclick="addToCart(10)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Product 2</h3>
+                <p>Price:Rupee 20</p>
+                <button onclick="addToCart(20)">Add to Cart</button>
+            </div>
+            <div class="product">
+                <h3>Product 3</h3>
+                <p>Price: Rupee 30</p>
+                <button onclick="addToCart(30)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <h2>Cart Summary</h2>
+            <p>Total Items: <span id="total-items">0</span></p>
+            <p>Total Price: Rupee <span id="total-price">0</span></p>
+            <button onclick="checkout()">Checkout</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
